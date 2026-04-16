@@ -100,7 +100,7 @@ Skills in this repository focus on:
 </details>
 
 <details>
-<summary>Security (4)</summary>
+<summary>Security (5)</summary>
 
 | Skill | Description | Version | Author |
 | ----- | ----------- | ------- | ------ |
@@ -108,6 +108,7 @@ Skills in this repository focus on:
 | [security-case-management](skills/security/case-management/SKILL.md) | Create, search, update, and manage SOC cases via the Kibana Cases API. Use when tracking incidents, linking alerts to cases, adding investigation notes, or managing triage output. | 0.1.0 | elastic |
 | [security-detection-rule-management](skills/security/detection-rule-management/SKILL.md) | Create, tune, and manage Elastic Security detection rules (SIEM and Endpoint). Use for false positives, exceptions, new coverage, noisy rules, or rule management via Kibana API. | 0.1.0 | elastic |
 | [security-generate-security-sample-data](skills/security/generate-security-sample-data/SKILL.md) | Generate sample security events, attack scenarios, and synthetic alerts for Elastic Security. Use when demoing, populating dashboards, testing detection rules, or setting up a POC. | 0.1.0 | elastic |
+| [security-siem-readiness](skills/security/siem-readiness/SKILL.md) | Assess SIEM operational readiness — data trust, detection health, enrichment, entity risk, retention, and ECS coverage. Use when checking if the SIEM is ready, generating readiness reports, investigating silent failures, or answering "is everything green?" | 0.1.0 | elastic |
 
 </details>
 
