@@ -1,7 +1,7 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "source_repo": "elastic/agent-skills",
-  "sandbox_sha": "7773a02cf0dc0fba2793c809c4888ba249066ee4",
+  "sandbox_sha": "324836fcc9f8abc5073cdbc8d8c839fd0d80ec7a",
   "skills": {
     "skills/cloud/access-management": {
       "name": "cloud-access-management",
